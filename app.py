@@ -18,6 +18,8 @@ Layout: a single page split 50/50, each half scrolls independently
 (overflow-y: auto on each column, overflow hidden on the page itself).
 """
 
+import os
+
 from fastapi import Request
 from nicegui import app, ui
 
@@ -111,7 +113,7 @@ if __name__ in {"__main__", "__mp_main__"}:
         title="Voltrix - Retail Management System",
         favicon="⚡",
         host="0.0.0.0",
-        port=8080,
+        port=int(os.environ.get("PORT", 8080)),
         reload=False,
         # Required for app.storage.user, which carries the pending order
         # (cart + billing) across the real redirect to /billdesk-payment
