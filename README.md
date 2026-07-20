@@ -1,3 +1,4 @@
+live demo- https://voltrix-3div.onrender.com/
 # Voltrix — Electronics Retail Management System
 
 A split-screen retail management system built with **Python + NiceGUI**:
