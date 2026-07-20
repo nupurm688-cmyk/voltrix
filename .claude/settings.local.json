@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(tasklist //FI \"IMAGENAME eq python.exe\" //FI \"IMAGENAME eq pythonw.exe\")",
+      "Bash(netstat -ano)",
+      "Bash(tasklist //V)",
+      "Bash(curl -s -o /dev/null -w \"placehold.co: %{http_code}\\\\n\" --max-time 5 https://placehold.co/400x300)",
+      "Bash(curl -s -o /dev/null -w \"picsum.photos: %{http_code}\\\\n\" --max-time 5 https://picsum.photos/400/300)",
+      "Bash(curl -s -o /dev/null -w \"source.unsplash: %{http_code}\\\\n\" --max-time 5 \"https://source.unsplash.com/400x300/?laptop\")",
+      "Bash(taskkill //PID 30276 //F)",
+      "Bash(curl -s -o /dev/null -w \"loremflickr laptop: %{http_code}\\\\n\" --max-time 6 \"https://loremflickr.com/400/300/laptop\")",
+      "Bash(curl -s -o /dev/null -w \"loremflickr headphones: %{http_code}\\\\n\" --max-time 6 \"https://loremflickr.com/400/300/headphones\")",
+      "Bash(curl -s -o /dev/null -w \"picsum seeded: %{http_code}\\\\n\" --max-time 6 \"https://picsum.photos/seed/test123/400/300\")",
+      "Bash(curl -sL -o /tmp/test1.jpg -w \"laptop1 -> %{http_code} %{content_type} %{size_download} bytes\\\\n\" --max-time 8 \"https://loremflickr.com/400/300/laptop?lock=1\")",
+      "Bash(curl -sL -o /tmp/test2.jpg -w \"laptop2 -> %{http_code} %{content_type} %{size_download} bytes\\\\n\" --max-time 8 \"https://loremflickr.com/400/300/laptop?lock=2\")",
+      "Bash(curl -sL -o /tmp/test3.jpg -w \"headphones1 -> %{http_code} %{content_type} %{size_download} bytes\\\\n\" --max-time 8 \"https://loremflickr.com/400/300/headphones?lock=1\")",
+      "Read(//tmp/**)",
+      "Bash(./venv/Scripts/python.exe -c \"import ast; [ast.parse\\(open\\(f, encoding='utf-8'\\).read\\(\\), f\\) for f in ['customer.py','admin.py','app.py','services.py','database.py','models.py']]; print\\('All files parse OK'\\)\")",
+      "mcp__claude-in-chrome__tabs_context_mcp"
+    ]
+  }
+}
